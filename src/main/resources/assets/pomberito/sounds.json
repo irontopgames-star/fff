@@ -1,0 +1,11 @@
+{
+  "whistle": {
+    "sounds": [
+      {
+        "name": "minecraft:block.note_block.flute",
+        "type": "event",
+        "pitch": 1.6
+      }
+    ]
+  }
+}
